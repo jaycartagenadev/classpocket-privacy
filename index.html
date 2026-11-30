@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for ClassPocket: Teacher Companion (com.classpocket.app) — an offline-first personal teaching companion for college instructors." />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy — ClassPocket</title>
+  <style>
+    :root {
+      --bg: #f2f4f7;
+      --bg-top: #e6f4f1;
+      --card: #ffffff;
+      --card-subtle: #f8fafc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: rgba(15, 23, 42, 0.09);
+      --brand: #005c55;
+      --brand-accent: #0d9488;
+      --brand-pill-bg: #d9faf3;
+      --brand-pill-text: #0f5c55;
+      --hero-start: #004f49;
+      --hero-mid: #0b6e66;
+      --hero-end: #0d9488;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      --code-bg: #eef2f6;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090e1a;
+        --bg-top: #0d2229;
+        --card: #131b2e;
+        --card-subtle: #0f1627;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: rgba(255, 255, 255, 0.1);
+        --brand: #5eead4;
+        --brand-accent: #2dd4bf;
+        --brand-pill-bg: rgba(17, 94, 89, 0.55);
+        --brand-pill-text: #ccfbf1;
+        --hero-start: #0b3f3b;
+        --hero-mid: #115e59;
+        --hero-end: #0f766e;
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+        --code-bg: #1e2a44;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 320px, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 55%, var(--hero-end) 100%);
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      color: #ecfdf5;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1rem;
+      max-width: 680px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .summary-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-card strong {
+      display: block;
+      color: var(--brand);
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .summary-card span {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 30px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--brand-pill-bg);
+      color: var(--brand-pill-text);
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      background: var(--code-bg);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .callout {
+      background: var(--card-subtle);
+      border-left: 4px solid var(--brand-accent);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--card-subtle);
+      color: var(--text);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    a {
+      color: var(--brand);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 16px 14px 48px;
+      }
+      .hero,
+      .card {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">Offline-First &amp; Privacy-By-Design</div>
+      <h1>ClassPocket Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how <strong>ClassPocket: Teacher Companion</strong> ("ClassPocket", "we", "our", or "the app") handles user and device information.
+      </p>
+      <div class="meta-row">
+        <span><strong>Application:</strong> ClassPocket (<code>com.classpocket.app</code>)</span>
+        <span><strong>Effective Date:</strong> November 30, 2026</span>
+        <span><strong>Applies To:</strong> Version 1.1.0 and later</span>
+      </div>
+    </header>
+
+    <section class="summary-grid" aria-label="Privacy Highlights">
+      <div class="summary-card">
+        <strong>100% Local by Default</strong>
+        <span>All schedules, DTR logs, rosters, attendance, and grades stay inside private storage on your phone.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Zero Developer Servers</strong>
+        <span>No mandatory accounts, no analytics SDKs, no advertising trackers, and no telemetry collection.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Client-Side Encryption</strong>
+        <span>Optional backups are encrypted on your device with AES-256-GCM before saving locally or to your Google Drive.</span>
+      </div>
+    </section>
+
+    <section class="card" id="overview">
+      <h2><span class="section-num">1</span> Overview &amp; Scope</h2>
+      <p>
+        ClassPocket is an offline-first personal teaching companion built for college instructors, lecturers, and educators. We do <strong>not</strong> operate remote backend databases that collect or store your personal data, teaching records, or student class records.
+      </p>
+      <p>
+        We do <strong>not</strong> sell, rent, monetize, or share your data with advertisers, data brokers, analytics platforms, or crash-reporting services.
+      </p>
+    </section>
+
+    <section class="card" id="local-data">
+      <h2><span class="section-num">2</span> Information Stored Locally on Your Device</h2>
+      <p>
+        All information you enter or generate in ClassPocket is stored locally inside your Android device's private application sandbox:
+      </p>
+      <ul>
+        <li>
+          <strong>Academic &amp; Schedule Data:</strong> Semesters, subjects, weekly class timetables, room assignments, class exceptions (holidays, cancellations, make-up classes), smart morning alarm settings, and personal teaching tasks.
+        </li>
+        <li>
+          <strong>Personal DTR &amp; Pay Estimation Records:</strong> Self-recorded Daily Time Record (DTR) time-in/time-out entries, configurable hourly rates, cutoff preferences, and optional paper DTR proof photos. When you attach a proof photo via the Android system picker or camera, ClassPocket resizes and re-encodes the image on your device to strip EXIF and GPS location metadata before saving it privately.
+        </li>
+        <li>
+          <strong>Class Rosters, Attendance &amp; Grade Book Records:</strong> Student full names and optional student ID numbers entered or imported by the instructor, attendance statuses, and grade book scores.
+        </li>
+        <li>
+          <strong>App Lock &amp; Encryption Credentials:</strong> If you enable the optional 6-digit App Lock PIN, only a salted SHA-256 cryptographic hash is stored on your device. If you save an optional backup passphrase, it is stored exclusively inside the hardware-backed Android Keystore via encrypted storage.
+        </li>
+      </ul>
+      <div class="callout">
+        <strong>Data Minimization for Student Rosters:</strong> ClassPocket strictly limits student roster fields to student name and optional student number. The app does <strong>not</strong> collect or store student photographs, phone numbers, email addresses, home addresses, or birthdates.
+      </div>
+    </section>
+
+    <section class="card" id="backups-google-drive">
+      <h2><span class="section-num">3</span> Optional Encrypted Backup &amp; Google Drive Integration</h2>
+      <p>
+        ClassPocket functions completely offline without signing in to any account. Connecting a cloud backup provider is strictly optional and disabled by default:
+      </p>
+      <ul>
+        <li>
+          <strong>Local Folder Backup (Offline):</strong> You may export encrypted <code>.cpbak</code> backup files directly to a folder of your choice on your device or external storage.
+        </li>
+        <li>
+          <strong>Optional Google Drive Backup:</strong> If you explicitly choose to connect Google Drive in <em>Settings &rarr; Encrypted Backup &amp; Restore</em>, ClassPocket uses Google Sign-In to authenticate your Google account and requests <strong>only</strong> the restricted <code>https://www.googleapis.com/auth/drive.appdata</code> (<code>appDataFolder</code>) scope.
+        </li>
+        <li>
+          <strong>Restricted Access Scope:</strong> The <code>drive.appdata</code> scope only permits ClassPocket to read, write, and manage its own hidden application backup folder (retaining up to the 5 most recent encrypted backups). ClassPocket <strong>cannot</strong> view, access, modify, or delete any of your personal files, photos, or folders in Google Drive.
+        </li>
+        <li>
+          <strong>End-to-End Client-Side Encryption:</strong> Before any backup archive is written to local storage or transmitted over HTTPS/TLS to your Google Drive <code>appDataFolder</code>, it is encrypted on your phone using <strong>AES-256-GCM</strong> with an encryption key derived from your passphrase via <strong>Argon2id</strong>. Your passphrase never leaves your device, and neither the developer nor Google can decrypt your backup files without it.
+        </li>
+      </ul>
+      <div class="callout">
+        <strong>Google API Services User Data Policy Disclosure:</strong> ClassPocket's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements. Google account information (such as your signed-in account email label) is displayed solely within the app's Backup Settings screen so you know which Google Drive account is connected, and is never transmitted to the developer or any third party.
+      </div>
+    </section>
+
+    <section class="card" id="data-sharing">
+      <h2><span class="section-num">4</span> How Information Is Used &amp; Shared</h2>
+      <p>
+        Because ClassPocket processes all schedules, alarms, attendance calculations, DTR estimates, and grades locally on your phone, <strong>no user data is shared with the developer or third-party analytics/advertising companies</strong>. Data leaves your app sandbox only through actions you explicitly initiate:
+      </p>
+      <ul>
+        <li>
+          <strong>User-Initiated Exports (CSV &amp; PDF):</strong> When you tap Export or Share on a timetable, DTR summary, attendance sheet, or grade book record, ClassPocket generates the CSV or PDF file locally on your device and hands it to Android's native system file saver or share sheet so you control exactly where it goes.
+        </li>
+        <li>
+          <strong>User-Enabled Google Drive Backup:</strong> If you enable Google Drive Backup (manual or scheduled weekly Wi-Fi backup), AES-256-GCM encrypted backup files are uploaded directly from your device to your own Google Drive <code>appDataFolder</code>, governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2><span class="section-num">5</span> Device Permissions We Request &amp; Why</h2>
+      <p>
+        ClassPocket requests only the Android permissions needed to deliver reliable alarms, local reminders, optional biometric App Lock, and optional encrypted backups:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose in ClassPocket</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Used <strong>exclusively</strong> when you explicitly connect Google Drive for user-initiated or weekly Wi-Fi encrypted backups. Never used for ads, tracking, or telemetry.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Displays smart wake-up alarms, pre-class reminders, optional daily DTR reminders, and next-class lockscreen cards.</td>
+            </tr>
+            <tr>
+              <td><code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+              <td>Ensures your morning smart class alarm rings accurately at the scheduled time with audio/vibration even when your phone screen is locked.</td>
+            </tr>
+            <tr>
+              <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Automatically reschedules active class alarms and local reminders after your phone restarts or changes time zones.</td>
+            </tr>
+            <tr>
+              <td><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td>
+              <td>Optional reliability setting so aggressive device battery savers do not silence scheduled morning class alarms.</td>
+            </tr>
+            <tr>
+              <td><code>USE_BIOMETRIC</code></td>
+              <td>Allows optional fingerprint or face authentication (handled securely by Android OS) to unlock App Lock and protected student-data screens.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="security">
+      <h2><span class="section-num">6</span> On-Device Security &amp; Privacy Safeguards</h2>
+      <p>
+        ClassPocket incorporates multiple technical safeguards to protect sensitive teaching and student class records on your phone:
+      </p>
+      <ul>
+        <li>
+          <strong>OS Cloud Auto-Backup Disabled:</strong> ClassPocket sets <code>android:allowBackup="false"</code> and enforces Android data-extraction exclusion rules so unencrypted SQLite databases, DTR proof photos, and settings are never silently uploaded by OS-level automatic backups or cable transfers.
+        </li>
+        <li>
+          <strong>Screenshot &amp; Screen-Recording Protection:</strong> Android's <code>FLAG_SECURE</code> window protection is enabled by default on Classes, Rosters, Attendance, Grade Book, and Backup screens to prevent accidental screenshots or recent-apps thumbnail exposure (configurable in Settings).
+        </li>
+        <li>
+          <strong>Automatic Background Re-Lock:</strong> When a 6-digit PIN is configured, student-data screens automatically re-lock after the app stays in the background for more than 1 minute.
+        </li>
+        <li>
+          <strong>Zero Student PII on Lockscreen &amp; Widgets:</strong> Lockscreen notifications, alarms, reminders, and Android home screen widgets display only class schedule metadata (subject code/title, room, and time) and never expose student names, counts, attendance records, or grades.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="retention-deletion">
+      <h2><span class="section-num">7</span> Data Retention &amp; How to Delete Your Data</h2>
+      <p>
+        Because we do not store your data on any developer server, you have complete, immediate control over your data retention and deletion at all times:
+      </p>
+      <ul>
+        <li>
+          <strong>Delete All Local Data In-App:</strong> Open <strong>Settings &rarr; Privacy &amp; App Lock &rarr; Clear all data</strong>. Confirming this action permanently erases all local database records (semesters, schedules, DTR logs, rosters, attendance, grades), DTR proof photos, local safety copies, your App Lock PIN, saved backup credentials, and scheduled background jobs.
+        </li>
+        <li>
+          <strong>Delete Cloud Backups &amp; Revoke Google Access:</strong> If you enabled Google Drive Backup, you can delete individual encrypted backups or disconnect Google Drive directly in <strong>Settings &rarr; Encrypted Backup &amp; Restore</strong>. You can also revoke ClassPocket's access and delete its hidden app data at any time from your Google Account settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a> or Google Drive &rarr; Settings &rarr; Manage Apps).
+        </li>
+        <li>
+          <strong>Uninstalling the App:</strong> Uninstalling ClassPocket from your Android device removes all local application databases, proof images, and keystore entries stored in private app storage. (Files you manually exported to shared folders or your Google Drive remain under your control until you delete them.)
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="children">
+      <h2><span class="section-num">8</span> Target Audience &amp; Children's Privacy</h2>
+      <p>
+        ClassPocket is a professional productivity tool designed for adult educators, college instructors, and academic staff. ClassPocket is <strong>not</strong> directed at children under the age of 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section class="card" id="changes">
+      <h2><span class="section-num">9</span> Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect new app features or regulatory requirements. Any updates will be published on this page with a revised "Effective Date" at the top of the document.
+      </p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2><span class="section-num">10</span> Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or ClassPocket's privacy practices, please contact the developer:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Jayson Cartagena</li>
+        <li><strong>Email:</strong> <a href="mailto:jaysoncartagena.dev@gmail.com">jaysoncartagena.dev@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 ClassPocket. Built offline-first for educators.
+    </footer>
+  </main>
+</body>
+</html>
